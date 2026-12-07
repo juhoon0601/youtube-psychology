@@ -1,0 +1,7 @@
+streamlit
+google-api-python-client
+python-dotenv
+pandas
+plotly
+transformers
+torch
